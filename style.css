@@ -1,0 +1,143 @@
+/* Konfigurasi Dasar */
+:root {
+    --primary-color: #3498db;
+    /* Biru */
+    --secondary-color: #2c3e50;
+    /* Abu-abu Tua */
+    --bg-light: #ecf0f1;
+    /* Abu-abu sangat muda */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-light);
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Container Utama Flexbox */
+.cv-container {
+    display: flex;
+    /* Mengaktifkan Flexbox */
+    max-width: 900px;
+    width: 100%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+}
+
+/* Sidebar (Kolom Kiri) */
+.sidebar {
+    flex: 1;
+    /* Ambil 1 bagian ruang */
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 30px 20px;
+}
+
+.profile-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    object-fit: cover;
+    border: 3px solid white;
+    margin-bottom: 70px;
+}
+
+.sidebar h3 {
+    color: var(--primary-color);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.icon {
+    margin-right: 8px;
+    font-size: 1.2em;
+}
+
+/* Main Content (Kolom Kanan) */
+.main-content {
+    flex: 3;
+    /* Ambil 3 bagian ruang, lebih besar dari sidebar */
+    padding: 30px;
+}
+
+.main-content h1 {
+    color: var(--secondary-color);
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.title {
+    color: var(--primary-color);
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.section {
+    margin-bottom: 25px;
+}
+
+.section h2 {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 5px;
+}
+
+/* Gaya untuk Daftar Keahlian */
+.skills-list {
+    display: flex;
+    /* Menggunakan Flexbox untuk keahlian */
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills-list span {
+    background-color: #e8f5e9;
+    color: #27ae60;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 600;
+}
+
+/* Gaya untuk Pengalaman Kerja */
+.job-item {
+    margin-top: 15px;
+}
+
+.job-item h4 {
+    margin: 0 0 5px 0;
+    color: var(--secondary-color);
+}
+
+.job-item .period {
+    font-size: 0.9em;
+    font-style: italic;
+    color: #7f8c8d;
+    margin-bottom: 5px;
+}
+
+/* Responsivitas: Tumpuk kolom pada layar kecil */
+@media (max-width: 700px) {
+    .cv-container {
+        flex-direction: column;
+        /* Mengubah arah menjadi vertikal */
+    }
+}
